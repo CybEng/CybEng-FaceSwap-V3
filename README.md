@@ -77,16 +77,18 @@
 
 All third-party copyrights, trademarks, patents, and intellectual property rights are strictly respected and remain the sole and exclusive property of their respective owners and contributors. The author of CybEng FaceSwap V.3 asserts **no ownership, authorship, or proprietary claim whatsoever** over any bundled third-party libraries, runtimes, or pre-trained neural network weights, which are redistributed unmodified solely in accordance with their respective upstream license terms:
 
-| Component | Included Files / Binaries | Copyright & License | Live Upstream Links |
+
+| Component | Included Files / Binaries | Copyright & License | Project & Direct License Links |
 | :--- | :--- | :--- | :--- |
-| **NVIDIA CUDA & cuDNN Runtime** | `_internal/nvidia/*/lib/*.so*` (`libcudnn`, `libcublas`, `libcudart`, `libcufft`, etc.) | Copyright © NVIDIA Corporation. Redistributed in object-code form under the NVIDIA Software License Agreement / CUDA & cuDNN EULAs. | [NVIDIA cuDNN](https://nvidia.com) · [cuDNN License Agreement](https://nvidia.com) |
-| **ONNX Runtime (GPU)** | `_internal/onnxruntime/*` (`libonnxruntime*.so`) | Copyright © Microsoft Corporation. Licensed under the **MIT License**. | [ONNX Runtime GitHub](https://github.com) · [MIT License](https://github.com) |
-| **InsightFace (`buffalo_l` & `inswapper_128`)** | `insightface_models/models/buffalo_l/*.onnx`, `inswapper_128.onnx`, `_internal/insightface/*` | Copyright © DeepInsight / InsightFace Contributors. Inference codebase licensed under the **MIT License**; pre-trained `buffalo_l` and `inswapper_128.onnx` model weights are strictly for **non-commercial research and personal use only**. | [InsightFace GitHub](https://github.com) · [InsightFace Official Site](https://insightface.ai) |
-| **CodeFormer** | `codeformer.onnx` | Copyright © 2022 S-Lab, Nanyang Technological University. Licensed under the **S-Lab License 1.0** (**non-commercial use only**). | [CodeFormer GitHub](https://github.com) · [S-Lab License 1.0](https://github.com) |
-| **OpenCV (`opencv-python`)** | `_internal/cv2/*` | Copyright © OpenCV Team & Contributors. Licensed under the **Apache License 2.0**. | [OpenCV GitHub](https://github.com) · [Apache 2.0 License](https://github.com) |
-| **Pillow (PIL Fork)** | `_internal/PIL/*` | Copyright © 2010–2026 Jeffrey A. Clark and Contributors. Licensed under the **MIT-CMU License**. | [Pillow GitHub](https://github.com) · [Pillow License](https://github.com) |
-| **NumPy & SciPy** | `_internal/numpy/*`, `_internal/scipy/*` | Copyright © NumPy & SciPy Developers. Licensed under the **BSD 3-Clause License**. | [NumPy GitHub](https://github.com) · [SciPy GitHub](https://github.com) |
+| **NVIDIA CUDA & cuDNN Runtime** | `_internal/nvidia/*/lib/*.so*` (`libcudnn`, `libcublas`, `libcudart`, `libcufft`, etc.) | Copyright © NVIDIA Corporation. Redistributed in object-code form under the NVIDIA Software License Agreement & cuDNN Supplement. | [NVIDIA cuDNN](https://nvidia.com) · [NVIDIA cuDNN EULA](https://docs.nvidia.com/cudnn/reference/eula) |
+| **ONNX Runtime (GPU)** | `_internal/onnxruntime/*` (`libonnxruntime*.so`) | Copyright © Microsoft Corporation. Licensed under the **MIT License**. | [ONNX Runtime](https://onnxruntime.ai) · [MIT License](https://github.com) |
+| **InsightFace (`buffalo_l` & `inswapper_128`)** | `insightface_models/models/buffalo_l/*.onnx`, `inswapper_128.onnx`, `_internal/insightface/*` | Copyright © DeepInsight / InsightFace Contributors. Code licensed under the **MIT License**; pre-trained `buffalo_l` and `inswapper_128.onnx` weights are strictly for **non-commercial research and personal use only**. | [InsightFace Official](https://www.insightface.ai/) · [License Terms](https://github.com) |
+| **CodeFormer** | `codeformer.onnx` | Copyright © 2022 S-Lab, Nanyang Technological University. Licensed under the **S-Lab License 1.0** (**non-commercial use only**). | [CodeFormer Project](https://shangchenzhou.com) · [S-Lab License 1.0](https://github.com/sczhou/CodeFormer/blob/master/LICENSE) |
+| **OpenCV (`opencv-python`)** | `_internal/cv2/*` | Copyright © OpenCV Team & Contributors. Licensed under the **Apache License 2.0**. | [OpenCV Official](https://opencv.org) · [Apache 2.0 License](https://github.com) |
+| **Pillow (PIL Fork)** | `_internal/PIL/*` | Copyright © 2010–2026 Jeffrey A. Clark and Contributors. Licensed under the **MIT-CMU License**. | [Pillow Docs](https://python-pillow.org/) · [MIT-CMU License](https://github.com/python-pillow/Pillow/blob/main/LICENSE) |
+| **NumPy & SciPy** | `_internal/numpy/*`, `_internal/scipy/*` | Copyright © NumPy & SciPy Developers. Licensed under the **BSD 3-Clause License**. | [NumPy License](https://numpy.org) · [SciPy License](https://scipy.org) |
 | **Python 3.14 Runtime & Tcl/Tk** | `_internal/libpython3.14.so*`, `_internal/tcl*`, `_internal/tk*` | Copyright © 2001–2026 Python Software Foundation. Licensed under the **PSF License Agreement**. | [Python.org](https://python.org) · [PSF License](https://python.org) |
+
 
 ---
 
